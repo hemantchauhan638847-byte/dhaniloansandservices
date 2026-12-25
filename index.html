@@ -602,6 +602,390 @@ window.addEventListener("load", function () {
         </div>
       </div>
     </div>
+    <!-- ========== PERSONAL LOAN EMI CALCULATOR SECTION ========== -->
+
+<section class="container my-5" id="loan-calculator">
+
+<div class="card border-0 shadow rounded-4 overflow-hidden">
+
+<div class="bg-primary text-white text-center p-4">
+<h2 class="fw-bold">
+Personal Loan EMI Calculator
+</h2>
+
+<p class="mb-0">
+Calculate your EMI, Interest and Total Repayment Amount
+</p>
+
+</div>
+
+
+<div class="card-body p-4 p-md-5">
+
+
+<div class="row g-4">
+
+
+<!-- Loan Amount -->
+
+<div class="col-md-6">
+
+<label class="fw-bold">
+Loan Amount (₹)
+</label>
+
+<input type="range"
+class="form-range"
+id="loanAmountRange"
+min="10000"
+max="5000000"
+step="10000"
+value="500000">
+
+
+<h5 class="text-primary">
+₹ <span id="loanAmountValue">500000</span>
+</h5>
+
+
+</div>
+
+
+
+<!-- Tenure -->
+
+<div class="col-md-6">
+
+<label class="fw-bold">
+Loan Tenure (Months)
+</label>
+
+<input type="range"
+class="form-range"
+id="loanMonthRange"
+min="6"
+max="84"
+step="1"
+value="24">
+
+
+<h5 class="text-primary">
+<span id="monthValue">24</span> Months
+</h5>
+
+</div>
+
+
+
+<!-- Interest -->
+
+<div class="col-md-6">
+
+<label class="fw-bold">
+Annual Interest Rate (%)
+</label>
+
+<input type="number"
+class="form-control"
+id="interestRate"
+value="12"
+min="1"
+max="50">
+
+</div>
+
+
+
+<!-- EMI Result -->
+
+<div class="col-md-6">
+
+<label class="fw-bold">
+Monthly EMI
+</label>
+
+<h3 class="text-success fw-bold">
+₹ <span id="emiResult">23536</span>
+</h3>
+
+</div>
+
+
+</div>
+
+
+
+<hr class="my-4">
+
+
+
+<div class="row text-center g-3">
+
+
+<div class="col-md-4">
+
+<div class="bg-light rounded-4 p-3">
+
+<h6>Total Loan Amount</h6>
+
+<h4>
+₹ <span id="totalLoan">500000</span>
+</h4>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<div class="bg-light rounded-4 p-3">
+
+<h6>Total Interest</h6>
+
+<h4 class="text-danger">
+₹ <span id="totalInterest">64864</span>
+</h4>
+
+</div>
+
+</div>
+
+
+
+<div class="col-md-4">
+
+<div class="bg-light rounded-4 p-3">
+
+<h6>Total Payment</h6>
+
+<h4 class="text-primary">
+₹ <span id="totalPayment">564864</span>
+</h4>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+<!-- Graph -->
+
+<div class="mt-5">
+
+<h4 class="fw-bold text-center mb-3">
+Loan Payment Graph
+</h4>
+
+
+<canvas id="loanChart"></canvas>
+
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- Chart JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+<script>
+
+let chart;
+
+
+
+function calculateLoan(){
+
+
+let principal =
+Number(document.getElementById("loanAmountRange").value);
+
+
+let months =
+Number(document.getElementById("loanMonthRange").value);
+
+
+let annualRate =
+Number(document.getElementById("interestRate").value);
+
+
+
+let monthlyRate =
+annualRate / 12 / 100;
+
+
+
+let emi;
+
+
+if(monthlyRate > 0){
+
+emi =
+(principal * monthlyRate *
+Math.pow(1+monthlyRate,months))
+/
+(Math.pow(1+monthlyRate,months)-1);
+
+}
+
+else{
+
+emi =
+principal/months;
+
+}
+
+
+
+let totalPayment =
+emi * months;
+
+
+let interest =
+totalPayment-principal;
+
+
+
+document.getElementById("loanAmountValue").innerHTML =
+principal.toLocaleString();
+
+
+
+document.getElementById("monthValue").innerHTML =
+months;
+
+
+
+document.getElementById("emiResult").innerHTML =
+Math.round(emi).toLocaleString();
+
+
+
+document.getElementById("totalLoan").innerHTML =
+principal.toLocaleString();
+
+
+
+document.getElementById("totalInterest").innerHTML =
+Math.round(interest).toLocaleString();
+
+
+
+document.getElementById("totalPayment").innerHTML =
+Math.round(totalPayment).toLocaleString();
+
+
+
+updateChart(
+principal,
+interest
+);
+
+
+}
+
+
+
+
+function updateChart(loan,interest){
+
+
+let ctx =
+document.getElementById("loanChart");
+
+
+
+if(chart){
+chart.destroy();
+}
+
+
+
+chart =
+new Chart(ctx,{
+
+type:"doughnut",
+
+data:{
+
+labels:[
+"Loan Amount",
+"Interest"
+],
+
+datasets:[{
+
+data:[
+loan,
+interest
+]
+
+}]
+
+},
+
+options:{
+
+responsive:true,
+
+plugins:{
+
+legend:{
+
+position:"bottom"
+
+}
+
+}
+
+}
+
+
+});
+
+
+}
+
+
+
+
+
+document
+.getElementById("loanAmountRange")
+.addEventListener("input",calculateLoan);
+
+
+
+document
+.getElementById("loanMonthRange")
+.addEventListener("input",calculateLoan);
+
+
+
+document
+.getElementById("interestRate")
+.addEventListener("input",calculateLoan);
+
+
+
+calculateLoan();
+
+
+</script>
+
     <!-- ========== PERSONAL LOAN ENQUIRY FORM ========== -->
     <section id="loan-enquiry" class="container my-5">
 
