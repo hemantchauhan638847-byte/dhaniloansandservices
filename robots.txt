@@ -1,0 +1,40 @@
+# Dhani Loans and Services Robots.txt
+
+User-agent: *
+
+Allow: /
+
+
+# Sitemap
+
+Sitemap: https://dhaniloansandservices.netlify.app/sitemap.xml
+
+
+# Allow Important Files
+
+Allow: /images/
+Allow: /favicon.png
+Allow: /apple-touch-icon.png
+Allow: /llms.txt
+Allow: /ai.txt
+Allow: /humans.txt
+
+
+# Block Private / System Files
+
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /.git/
+Disallow: /node_modules/
+
+
+# Block Testing Pages
+
+Disallow: /test/
+Disallow: /demo/
+
+
+# Host
+
+Host: https://dhaniloansandservices.netlify.app/

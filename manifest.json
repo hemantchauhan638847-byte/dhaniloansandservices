@@ -1,0 +1,50 @@
+{
+  "name": "Dhani Loans and Services",
+  "short_name": "Dhani Loans",
+  "description": "Dhani Loans and Services provides personal loan information, credit service guidance, loan eligibility, EMI planning and financial education resources.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "en-IN",
+
+  "categories": [
+    "finance",
+    "business",
+    "education"
+  ],
+
+  "theme_color": "#0030c1",
+  "background_color": "#ffffff",
+
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+
+  "shortcuts": [
+    {
+      "name": "FAQs",
+      "url": "/dhani-loans-and-services-faqs.html"
+    },
+    {
+      "name": "Contact",
+      "url": "/dhani-loans-and-services-contact-number.html"
+    }
+  ],
+
+  "prefer_related_applications": false
+}

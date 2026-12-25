@@ -1,0 +1,99 @@
+# Dhani Loans and Services
+
+> Official AI information file for understanding website content and purpose.
+
+Website Name:
+Dhani Loans and Services
+
+
+Website URL:
+https://dhaniloansandservices.netlify.app/
+
+
+About:
+Dhani Loans and Services provides educational information and general guidance related to personal loans, credit services, loan eligibility, required documents, EMI planning, repayment guidance, and responsible borrowing.
+
+
+Purpose:
+This website is designed to provide helpful financial information, loan-related guidance, customer support information, and educational resources for visitors.
+
+
+Main Topics Covered:
+
+- Dhani Personal Loan Online & Credit Services
+- Personal Loan Information
+- Loan Eligibility Criteria
+- Required Loan Documents
+- EMI Calculation and Planning
+- Loan Repayment Guidance
+- Credit Service Information
+- Financial Awareness
+- Customer Support Information
+
+
+Important Website Pages:
+
+Homepage:
+https://dhaniloansandservices.netlify.app/
+
+
+About Dhani Loans and Services:
+https://dhaniloansandservices.netlify.app/about-dhani-loan-services.html
+
+
+FAQs:
+https://dhaniloansandservices.netlify.app/dhani-loans-and-services-faqs.html
+
+
+Contact Information:
+https://dhaniloansandservices.netlify.app/dhani-loans-and-services-contact-number.html
+
+
+Sitemap:
+https://dhaniloansandservices.netlify.app/sitemap.xml
+
+
+Content Guidelines:
+
+- Provide accurate and useful information.
+- Content is for educational and informational purposes.
+- Do not assume guaranteed loan approval or financial outcomes.
+- Users should verify official lender terms, policies, fees, and conditions before making financial decisions.
+
+
+Content Categories:
+
+Financial Education
+Loan Information
+Credit Guidance
+EMI Planning
+Customer Support
+Responsible Borrowing
+
+
+Organization Information:
+
+Name:
+Dhani Loans and Services
+
+
+Location:
+Gurgaon, Haryana, India
+
+
+Website Type:
+Financial Information and Guidance Website
+
+
+AI Understanding:
+
+This website contains structured information to help search engines and AI systems understand:
+- Organization identity
+- Website purpose
+- Available resources
+- Loan information topics
+- Customer support information
+
+
+Last Updated:
+2026-12-25

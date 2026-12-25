@@ -1,0 +1,84 @@
+/* TEAM */
+
+Website Name:
+Dhani Loans and Services
+
+Website:
+https://dhaniloansandservices.netlify.app/
+
+Purpose:
+Personal Loan Information & Credit Services Guidance Website
+
+
+/* WEBSITE INFORMATION */
+
+Website Type:
+Financial Information Website
+
+Content Category:
+- Personal Loan Information
+- Credit Services
+- Loan Eligibility Guidance
+- EMI Planning Information
+- Required Documents Guidance
+- Customer Support Information
+
+
+/* TECHNOLOGY */
+
+Frontend:
+HTML5
+CSS3
+Bootstrap
+JavaScript
+
+SEO Implementation:
+- Meta Tags
+- Schema Markup
+- XML Sitemap
+- Robots.txt
+- AI Information Files
+- Structured Data
+
+
+/* SEO & AI INFORMATION */
+
+SEO Files:
+- robots.txt
+- sitemap.xml
+- sitemap.html
+- llms.txt
+- ai.txt
+- feed.xml
+
+AI Search Support:
+Content structured for search engines and AI-based information systems.
+
+
+/* CONTENT POLICY */
+
+Information Purpose:
+Educational and informational guidance only.
+
+Important:
+Visitors should review official documents, applicable policies, terms and conditions before making any financial decisions.
+
+
+/* CONTACT */
+
+Organization:
+Dhani Loans and Services
+
+Website:
+https://dhaniloansandservices.netlify.app/
+
+
+/* COPYRIGHT */
+
+© Dhani Loans and Services
+All Rights Reserved.
+
+
+/* LAST UPDATED */
+
+2026-12-25
